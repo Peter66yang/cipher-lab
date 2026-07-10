@@ -1,0 +1,20 @@
+{
+  "name": "密碼機實驗室",
+  "short_name": "密碼機",
+  "description": "從凱撒轉盤到 Enigma 密碼機的加密學習遊戲",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1b120b",
+  "theme_color": "#241a12",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

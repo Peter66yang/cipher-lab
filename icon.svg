@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#241a12"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#8a6f1c" stroke-width="10"/>
+  <circle cx="256" cy="256" r="104" fill="#322418" stroke="#c9a227" stroke-width="8"/>
+  <g fill="#c9a227">
+    <circle cx="256" cy="126" r="13"/>
+    <circle cx="348" cy="164" r="13"/>
+    <circle cx="386" cy="256" r="13"/>
+    <circle cx="348" cy="348" r="13"/>
+    <circle cx="256" cy="386" r="13"/>
+    <circle cx="164" cy="348" r="13"/>
+    <circle cx="126" cy="256" r="13"/>
+    <circle cx="164" cy="164" r="13"/>
+  </g>
+  <circle cx="256" cy="126" r="21" fill="#ffdf74"/>
+  <text x="256" y="258" font-family="monospace" font-size="92" font-weight="bold"
+        fill="#ffdf74" text-anchor="middle" dominant-baseline="central">E</text>
+</svg>
